@@ -26,13 +26,13 @@
 	],
 	"dependencies": {
 		"@tutao/tutanota-error": "303.250807.0",
-		"@tutao/tutanota-utils": "303.250807.0"
+		"@tutao/tutanota-utils": "314.251111.0"
 	},
 	"devDependencies": {
 		"typescript": "5.8.3",
 		"binaryen": "123.0.0",
 		"@tutao/otest": "303.250807.0",
 		"fs-extra": "11.3.0",
-		"zx": "8.1.5"
+		"zx": "8.8.5"
 	}
 }
