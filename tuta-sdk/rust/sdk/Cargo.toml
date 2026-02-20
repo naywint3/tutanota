@@ -24,7 +24,7 @@ lz4_flex = { version = "0.11.3", default-features = false, features = [
     "safe-decode",
     "std",
 ] }
-time = { version = "0.3.37", features = ["serde", "macros", "local-offset"] }
+time = { version = "0.3.47", features = ["serde", "macros", "local-offset"] }
 time-tz = { version = "2.0.0", features = ["db", "posix-tz"] }
 
 aes = { version = "0.8.4", features = ["zeroize"] }
@@ -39,7 +39,7 @@ pqcrypto-mlkem = { version = "0.1.0", default-features = false, features = [
     "std",
 ] }
 pqcrypto-traits = "0.3.5"
-rsa = "0.9.6"
+rsa = "0.9.10"
 sha3 = "0.10.8"
 rand_core = { version = "0.6.4", features = ["getrandom"] }
 
